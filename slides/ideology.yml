@@ -1,0 +1,63 @@
+# 课程思政 · 思维工具微课（与网页教材中嵌入的微课一一对应）
+# 生成课件时，本章有微课的，会在对应小节末尾自动加一页“思维工具微课”，也可在底稿里写 !ideology 编号 指定位置。
+# 微课重做或换链接时只改这里：video 是网页教材里的视频路径（相对 site_url），cover 是封面截图。
+- id: B1
+  title: 改一个价格，全店都变了
+  tool: 先留退路
+  duration: '4:33'
+  summary: 一条漏写条件的修改语句改掉全店价格，改数据之前先留退路。
+  chapter: 3
+  section: '3.6'
+  section_title: 插入、修改、删除数据
+  video: assets/video/b1.mp4
+  cover: images/ideology/b1.jpg
+- id: B2
+  title: 先画图，再建表
+  tool: 验收标准先行
+  duration: '4:12'
+  summary: 一张订单装不下三样商品，表推倒重建：先画 E-R 图、定好需求再建表。
+  chapter: 6
+  section: '6.1'
+  section_title: 数据库设计的六个阶段
+  video: assets/video/b2.mp4
+  cover: images/ideology/b2.jpg
+- id: B3
+  title: 索引，越多越好吗？
+  tool: 权衡表
+  duration: '4:21'
+  summary: 索引让查询变快，却让结账变慢，用权衡表决定该在哪些列上建索引。
+  chapter: 8
+  section: '8.2'
+  section_title: 索引是什么
+  video: assets/video/b3.mp4
+  cover: images/ideology/b3.jpg
+- id: B4
+  title: 扣了库存，订单却没记上
+  tool: 先留退路
+  duration: '4:07'
+  summary: 扣库存和记订单之间停电，账就乱了，用事务给数据操作留好退路。
+  chapter: 9
+  section: '9.1'
+  section_title: 事务
+  video: assets/video/b4.mp4
+  cover: images/ideology/b4.jpg
+- id: B5
+  title: 店员该看到会员的手机号吗？
+  tool: 授权与知情
+  duration: '4:37'
+  summary: 把管理员账号给了兼职店员，会员信息外泄：权限只给到够用为止。
+  chapter: 10
+  section: '10.4'
+  section_title: 用户与权限
+  video: assets/video/b5.mp4
+  cover: images/ideology/b5.jpg
+- id: B6
+  title: 输入框里的一句话
+  tool: 验收标准先行
+  duration: '4:36'
+  summary: 输入框里一段带引号的符号就能列出全店订单，先想清楚什么算“测过了”。
+  chapter: 11
+  section: '11.2'
+  section_title: 参数化查询：堵住 SQL 注入
+  video: assets/video/b6.mp4
+  cover: images/ideology/b6.jpg
