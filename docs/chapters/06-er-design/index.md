@@ -75,7 +75,7 @@ flowchart LR
 
 最后那条虚线很重要：设计不是一次就完的。业务变了（比如开网上订货），就要回到第 ① 步。越往后发现问题，改起来越贵：在纸上改 E-R 图只要几分钟，数据库上线一年后再改表结构，可能要停业务、迁移数据、改程序。
 
-??? microvideo "思维工具微课｜先画图，再建表　4 分 12 秒"
+??? microvideo "思维工具微课｜先画图，再建表　2 分 42 秒"
 
     <video class="mv-video" controls preload="none" playsinline poster="../../assets/video/b2.jpg">
       <source src="../../assets/video/b2.mp4" type="video/mp4">

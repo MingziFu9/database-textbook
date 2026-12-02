@@ -213,7 +213,7 @@ InnoDB 的表有两种索引：<sup class="cite">[[7]](#ref8-7)</sup>
 1. **每张表都要有主键**，最好是短小的、自动增长的整数（第 3 章就是这么做的）。主键越短，所有二级索引越小；
 2. 如果查询要的列**全在二级索引里**，就不用回表，更快。这叫**覆盖索引**，EXPLAIN 的 Extra 列会显示 `Using index`。这也是“不要 SELECT *，只取需要的列”的原因之一。
 
-??? microvideo "思维工具微课｜索引，越多越好吗？　4 分 21 秒"
+??? microvideo "思维工具微课｜索引，越多越好吗？　2 分 25 秒"
 
     <video class="mv-video" controls preload="none" playsinline poster="../../assets/video/b3.jpg">
       <source src="../../assets/video/b3.mp4" type="video/mp4">

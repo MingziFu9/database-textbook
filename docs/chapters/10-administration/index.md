@@ -399,13 +399,13 @@ ERROR 3955 (HY000): Access denied for user 'temp'@'localhost'. Account is blocke
 
     编者用 clerk 登录后查手机号、改价格，分别得到 `ERROR:  permission denied for table customer` 和 `ERROR:  permission denied for table product`。GRANT、REVOKE 的写法和 MySQL 几乎一样。
 
-??? microvideo "思维工具微课｜店员该看到会员的手机号吗？　4 分 37 秒"
+??? microvideo "思维工具微课｜店员该看到会员的手机号吗？　2 分 51 秒"
 
     <video class="mv-video" controls preload="none" playsinline poster="../../assets/video/b5.jpg">
       <source src="../../assets/video/b5.mp4" type="video/mp4">
     </video>
 
-    **这一集的思维工具：授权与知情。** 什么时候用：要把钥匙交给别人。怎么用：需要吗？主人知道吗？。局限：人走了，权限要收回。
+    **这一集的思维工具：授权与知情。** 什么时候用：要把钥匙交给别人。怎么用：需要吗？主人知道吗？局限：人走了，权限要收回。
 
     **看完选两件做：**
 

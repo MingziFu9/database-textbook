@@ -4,7 +4,7 @@
 - id: B1
   title: 改一个价格，全店都变了
   tool: 先留退路
-  duration: '4:33'
+  duration: '2:43'
   summary: 一条漏写条件的修改语句改掉全店价格，改数据之前先留退路。
   chapter: 3
   section: '3.6'
@@ -14,7 +14,7 @@
 - id: B2
   title: 先画图，再建表
   tool: 验收标准先行
-  duration: '4:12'
+  duration: '2:42'
   summary: 一张订单装不下三样商品，表推倒重建：先画 E-R 图、定好需求再建表。
   chapter: 6
   section: '6.1'
@@ -24,7 +24,7 @@
 - id: B3
   title: 索引，越多越好吗？
   tool: 权衡表
-  duration: '4:21'
+  duration: '2:25'
   summary: 索引让查询变快，却让结账变慢，用权衡表决定该在哪些列上建索引。
   chapter: 8
   section: '8.2'
@@ -34,7 +34,7 @@
 - id: B4
   title: 扣了库存，订单却没记上
   tool: 先留退路
-  duration: '4:07'
+  duration: '2:41'
   summary: 扣库存和记订单之间停电，账就乱了，用事务给数据操作留好退路。
   chapter: 9
   section: '9.1'
@@ -44,7 +44,7 @@
 - id: B5
   title: 店员该看到会员的手机号吗？
   tool: 授权与知情
-  duration: '4:37'
+  duration: '2:51'
   summary: 把管理员账号给了兼职店员，会员信息外泄：权限只给到够用为止。
   chapter: 10
   section: '10.4'
@@ -54,7 +54,7 @@
 - id: B6
   title: 输入框里的一句话
   tool: 验收标准先行
-  duration: '4:36'
+  duration: '2:35'
   summary: 输入框里一段带引号的符号就能列出全店订单，先想清楚什么算“测过了”。
   chapter: 11
   section: '11.2'

@@ -528,7 +528,7 @@ ERROR 1175 (HY000) at line 1: You are using safe update mode and you tried to up
 
 DBeaver 默认对没有 WHERE 的 UPDATE、DELETE 会弹出确认框，看到它时要停下来想一想。
 
-??? microvideo "思维工具微课｜改一个价格，全店都变了　4 分 33 秒"
+??? microvideo "思维工具微课｜改一个价格，全店都变了　2 分 43 秒"
 
     <video class="mv-video" controls preload="none" playsinline poster="../../assets/video/b1.jpg">
       <source src="../../assets/video/b1.mp4" type="video/mp4">

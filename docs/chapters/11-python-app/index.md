@@ -177,7 +177,7 @@ col = allowed.get(user_choice, "product_id")            # 不在名单里就用�
 cur.execute(f"SELECT name FROM product ORDER BY {col}")
 ```
 
-??? microvideo "思维工具微课｜输入框里的一句话　4 分 36 秒"
+??? microvideo "思维工具微课｜输入框里的一句话　2 分 35 秒"
 
     <video class="mv-video" controls preload="none" playsinline poster="../../assets/video/b6.jpg">
       <source src="../../assets/video/b6.mp4" type="video/mp4">
@@ -189,7 +189,7 @@ cur.execute(f"SELECT name FROM product ORDER BY {col}")
 
     - 玩一玩：看注入是怎么发生的动画。
     - 审一审 AI：让它写查询程序，看有没有拼接输入。
-    - 想一想自己：给手上的事写三条“坏情况”。
+    - 想一想自己：给手上的事写三条“坏情况”
 
     <p class="mv-note">本片配音和部分画面由 AI 生成。</p>
 

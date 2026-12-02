@@ -145,7 +145,7 @@ ERROR 1452 (23000): Cannot add or update a child row: a foreign key constraint f
 
     哪怕程序有漏洞，数据库也不会让库存变成负数。
 
-??? microvideo "思维工具微课｜扣了库存，订单却没记上　4 分 07 秒"
+??? microvideo "思维工具微课｜扣了库存，订单却没记上　2 分 41 秒"
 
     <video class="mv-video" controls preload="none" playsinline poster="../../assets/video/b4.jpg">
       <source src="../../assets/video/b4.mp4" type="video/mp4">
